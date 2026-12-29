@@ -135,9 +135,9 @@ const krish = {
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/KrishPatel511/Auralyx/pull/1) in [KrishPatel511/Auralyx](https://github.com/KrishPatel511/Auralyx)
-2. 💪 Opened PR [#1](https://github.com/KrishPatel511/Auralyx/pull/1) in [KrishPatel511/Auralyx](https://github.com/KrishPatel511/Auralyx)
-3. 🎉 Merged PR [#4](https://github.com/KrishPatel511/learning-journal/pull/4) in [KrishPatel511/learning-journal](https://github.com/KrishPatel511/learning-journal)
+1. 🎉 Merged PR [#7](https://github.com/KrishPatel511/learning-journal/pull/7) in [KrishPatel511/learning-journal](https://github.com/KrishPatel511/learning-journal)
+2. 💪 Opened PR [#7](https://github.com/KrishPatel511/learning-journal/pull/7) in [KrishPatel511/learning-journal](https://github.com/KrishPatel511/learning-journal)
+3. 🎉 Merged PR [#6](https://github.com/KrishPatel511/learning-journal/pull/6) in [KrishPatel511/learning-journal](https://github.com/KrishPatel511/learning-journal)
 <!--END_SECTION:activity-->
 
 </details>
